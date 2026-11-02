@@ -38,7 +38,6 @@ reciters = f"""{COLOR_YELLOW}╭────────────────
 {COLOR_YELLOW}╰─────────────────────────────────────────────────────────────────╯{COLOR_RESET}"""
 
 reciters_urls = {
-
     "1" : "https://server7.mp3quran.net/basit/",
     "2" : "https://server13.mp3quran.net/husr/",
     "3" : "https://server10.mp3quran.net/minsh/",

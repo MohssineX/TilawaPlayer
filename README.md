@@ -76,47 +76,48 @@ A lightweight Quran player built with Python that runs in the terminal and suppo
 
 ## Installation
 
-### Clone the repository :
+> No virtual environment or manual `pip` commands are needed. The installer handles everything.
+
+### One-line install (Linux & macOS) :
 
 ```bash
-git clone https://github.com/MohssineX/TilawaPlayer.git
+curl -fsSL https://raw.githubusercontent.com/AhmedAl-Bahrawy/TilawaPlayer/main/install.sh | bash
+```
+
+### Or clone the repository and run the installer :
+
+```bash
+git clone https://github.com/AhmedAl-Bahrawy/TilawaPlayer.git
 cd TilawaPlayer
+./install.sh
 ```
 
-### Install dependencies :
+The installer copies the player to `~/.local/share/tilawaplayer`, installs the Python dependencies automatically, and adds a `tilawa` command to `~/.local/bin`.
+
+When the installation is done, open a new terminal (or run `source ~/.bashrc`) and start the player from anywhere with :
 
 ```bash
-pip install -r requirements.txt
+tilawa
 ```
 
-Or
+Downloaded audio files are saved in the directory you are in when you run the command.
 
-```bash
-pip install miniaudio
-```
+> Run `sudo ./install.sh` for a system-wide installation (`/usr/local/bin`),
+> and `./install.sh --uninstall` to remove the player.
 
 ## Usage
 
 Run the program :
 
 ```bash
-cd src
+tilawa
 ```
 
-```bash
-python main.py
-```
-
-If your system uses `python3` :
-
-```bash
-python3 main.py
-```
 ---
 
 ## If you are a Linux user :
 
-If you are a Linux user, simply clone the repository and then
+The old manual way still works. Simply clone the repository and then
 
 ```bash
 chmod +x setup.sh
