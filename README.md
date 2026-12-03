@@ -16,9 +16,11 @@ A lightweight Quran player built with Python that runs in the terminal and suppo
 ![TilawaPlayer](TilawaPlayer.png)
 ![reciters](reciters.png)
 
-> [!IMPORTANT]
+> [!NOTE]
 > 
-> **This project is currently archived and development has stopped.**
+> Currently, the **TilawaPlayer** project is still in **Beta**, so you may encounter errors, unexpected behavior, or unstable features.
+>
+> **Feel free to report any bugs or issues.**
 
 
 ## Features 
