@@ -29,7 +29,7 @@ def main():
     except Exception as err :
         print("\033c", end="")
         print("")
-        print("X( PANIC! TilawaPlayer couldn't start.")
+        print("\033[31mPANIC! : TilawaPlayer hit an unexpected error X(\033[0m")
         print("="*50)
         print("")
         print(f"Python code error : {err}")
