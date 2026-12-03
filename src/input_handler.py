@@ -4,7 +4,7 @@
 
 # Copyright (C) 2026 Mohssine <https://github.com/MohssineX>
 
-# input_hundler.py
+# input_handler.py
 
 import config as cfg
 from config import COLOR_RED, COLOR_RESET
