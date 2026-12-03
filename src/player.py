@@ -1,7 +1,5 @@
 # mimi is a nice cat 
-
 # github : https://github.com/MohssineX
-
 # Copyright (C) 2026 Mohssine <https://github.com/MohssineX>
 
 # player.py
@@ -28,7 +26,7 @@ def play_surah(url, Nsurahint):
                 if not self.error_occurred:
                     print("")
                     print("")
-                    print(f"{COLOR_RED}Err203 : Unexpected disconnection [Please restart {cfg.appName}]{COLOR_RESET}", flush=True)
+                    print(f"{COLOR_RED}Err203 : Unexpected disconnection X( [Please restart {cfg.appName}]{COLOR_RESET}", flush=True)
                     print("")
                     print(f"{COLOR_GREEN}Type 'r' to restart or 'q' to quit : {COLOR_RESET}", end="", flush=True)
 
