@@ -1,7 +1,5 @@
 # mimi is a nice cat 
-
 # github : https://github.com/MohssineX
-
 # Copyright (C) 2026 Mohssine <https://github.com/MohssineX>
 
 # input_handler.py
