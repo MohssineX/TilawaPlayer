@@ -1,0 +1,41 @@
+# mimi is a nice cat
+# github : https://github.com/MohssineX
+# Copyright (C) 2026 Mohssine <https://github.com/MohssineX>
+
+# main.py
+
+def main():
+    # import basic libraries
+    import sys
+    import os
+    import signal
+
+    if sys.platform == "win32": # Enable ANSI escape codes on Windows (not needed on Linux/Mac)
+        os.system("")
+
+    # Exit the application when pressing Ctrl+C.
+
+    def handle_interrupt(sig, frame):
+        print("\n")
+        print("\033[33mThank you for using TilawaPlayer!\033[0m")
+        sys.exit()
+
+    signal.signal(signal.SIGINT, handle_interrupt)
+
+    try:
+        import core
+        core.run()
+
+    except Exception as err :
+        print("\033c", end="")
+        print("")
+        print("X( PANIC! TilawaPlayer couldn't start.")
+        print("="*50)
+        print("")
+        print(f"Python code error : {err}")
+        print("")
+        input("Please press enter to exit :")
+        sys.exit()
+
+if __name__ == "__main__":
+    main()
