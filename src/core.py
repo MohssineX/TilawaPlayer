@@ -10,6 +10,7 @@
 from config import COLOR_GREEN, COLOR_RED, COLOR_YELLOW, COLOR_RESET
 import config as cfg
 import logo
+from datetime import datetime
 import input_handler
 import player
 import downloader
@@ -21,6 +22,10 @@ def run():
         print("\033c", end="")
 
         print(f"{COLOR_GREEN}{logo.logo}{COLOR_RESET}")
+
+        if datetime.now().weekday() == 4: # Friday
+            print(f"{COLOR_GREEN}Jumu'ah Mubarak! Don't forget Surah Al-Kahf{COLOR_RESET}")
+            print("")
 
         print(f"{COLOR_YELLOW}Welcome to the {cfg.appName} app{COLOR_RESET}")
         print("")
