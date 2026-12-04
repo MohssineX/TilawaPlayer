@@ -32,7 +32,7 @@ def main():
         print("\033[31mPANIC! : TilawaPlayer hit an unexpected error X(\033[0m")
         print("="*50)
         print("")
-        print(f"Python code error : {err}")
+        print(f"What happened : {err}")
         print("")
         input("Please press enter to exit :")
         sys.exit()
