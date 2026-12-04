@@ -4,8 +4,8 @@
 
 ![TilawaPlayer Logo](logo/TilawaPlayer-logo-180.png)
 
-![Python](https://img.shields.io/badge/python-3-blue)
-![License](https://img.shields.io/badge/license-GPLv3-blue)
+![Python](https://img.shields.io/badge/python-3-3776AB?logo=python&logoColor=white)
+![License](https://img.shields.io/badge/license-GPLv3-green)
 ![Reciters](https://img.shields.io/badge/Reciters-30-1E8A4C)
 ![Stars](https://img.shields.io/github/stars/MohssineX/TilawaPlayer?style=social)
 
