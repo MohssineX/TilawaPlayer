@@ -8,6 +8,8 @@
 import logging
 import os
 
+logging.raiseExceptions = False
+
 SEPARATOR = "=" * 50
 LOG_ENABLED = False
 
