@@ -14,6 +14,7 @@ from datetime import datetime
 import input_handler
 import player
 import downloader
+from logger import log_error
 
 def run():
     running = True
@@ -42,6 +43,7 @@ def run():
                         break
 
                     except Exception:
+                        log_error()
                         input(f"{COLOR_RED}Err201 : Streaming failed [Check your internet or Wi-Fi connection and try again]>>>{COLOR_RESET}")
                         print("")
 
@@ -51,6 +53,7 @@ def run():
                     break
 
                 except Exception:
+                    log_error()
                     print("")
                     input(f"{COLOR_RED}Err202 : Download failed [Check your internet connection, available disk space, and folder write permissions]>>>{COLOR_RESET}")
                     print("")
