@@ -10,12 +10,14 @@ import os
 
 try:
 
+    SEPARATOR = "=" * 50
+
     LOG_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "log.log")
 
     logging.basicConfig(
         filename=LOG_PATH,
         level=logging.ERROR,
-        format="%(asctime)s | %(levelname)s | %(message)s",
+        format=f"\n{SEPARATOR}\n\n%(asctime)s | %(levelname)s | %(message)s",
         encoding="utf-8",
     )
 
