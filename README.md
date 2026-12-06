@@ -4,8 +4,8 @@
 
 ![TilawaPlayer Logo](logo/TilawaPlayer-logo-180.png)
 
-![Python](https://img.shields.io/badge/python-3-blue)
-![License](https://img.shields.io/badge/license-GPLv3-blue)
+![Python](https://img.shields.io/badge/python-3-3776AB?logo=python&logoColor=white)
+![License](https://img.shields.io/badge/license-GPLv3-green)
 ![Reciters](https://img.shields.io/badge/Reciters-30-1E8A4C)
 ![Stars](https://img.shields.io/github/stars/MohssineX/TilawaPlayer?style=social)
 
@@ -16,9 +16,11 @@ A lightweight Quran player built with Python that runs in the terminal and suppo
 ![TilawaPlayer](TilawaPlayer.png)
 ![reciters](reciters.png)
 
-> [!IMPORTANT]
+> [!NOTE]
 > 
-> **This project is currently archived and development has stopped.**
+> Currently, the **TilawaPlayer** project is still in **Beta**, so you may encounter errors, unexpected behavior, or unstable features.
+>
+> **Feel free to report any bugs or issues.**
 
 
 ## Features 
@@ -66,10 +68,13 @@ A lightweight Quran player built with Python that runs in the terminal and suppo
 - Windows
 - Linux
 - macOS
+- BSD (FreeBSD, OpenBSD, NetBSD)
+
+Tested on : Linux, Windows 
 
 ## Requirements
 
-* Python 3.10 or later
+* Python 3.11 or later
 * miniaudio
 * Internet connection
 * Terminal with ANSI escape sequence support

@@ -1,13 +1,13 @@
-# mimi is a nice cat 
-
+# mimi is a nice cat
 # github : https://github.com/MohssineX
-
 # Copyright (C) 2026 Mohssine <https://github.com/MohssineX>
+# SPDX-License-Identifier: GPL-3.0-only
 
-# input_hundler.py
+# input_handler.py
 
 import config as cfg
 from config import COLOR_RED, COLOR_RESET
+from logger import log_error
 
 def get_user_input():
     while True:
@@ -18,7 +18,7 @@ def get_user_input():
         print("[2] Download audio file")
         print("")
 
-        option = input("Enter option number : ") 
+        option = input("Enter option number : ")
         print("")
 
         if option == "1" or option == "2":
@@ -46,13 +46,14 @@ def get_user_input():
 
     while True:
 
-        while True: 
+        while True:
             try:
                 Nsurah = int(input("Enter the number of the surah in the Quran : "))
                 print("")
                 break
 
             except ValueError:
+                log_error()
                 print("")
                 print(f"{COLOR_RED}Err103 : Invalid input [Please enter a number only]{COLOR_RESET}")
                 print("")
@@ -60,7 +61,7 @@ def get_user_input():
         if 1 <= Nsurah <= 114:
             Nsurahint = f"{Nsurah:03}"
             break
-        
+
         else:
             print(f"{COLOR_RED}Err104 : Invalid surah number [Please enter a number between 1 and 114]{COLOR_RESET}")
             print("")
