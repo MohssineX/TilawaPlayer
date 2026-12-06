@@ -1,6 +1,10 @@
 # Contributing to TilawaPlayer
 
+<div align="center">
+
 ![TilawaPlayer Logo](logo/TilawaPlayer-logo-180.png)
+
+<div>
 
 Thanks for wanting to help make **TilawaPlayer** better! Please read these rules before opening an issue or a pull request.
 
