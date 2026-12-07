@@ -33,7 +33,7 @@ def download_surah(url, reciter, Nsurahint):
 
                 file.write(chunk)
                 downloaded += len(chunk)
-                print(f"\033[F\033[KDownloaded : {downloaded / 1024 / 1024:.1f}/{total / 1024 / 1024:.1f}MB")
+                print(f"\033[F\033[KDownloaded : {downloaded / 1024 / 1024:.2f}/{total / 1024 / 1024:.2f}MB")
 
     os.replace(temp_path, file_path)
     print("")
