@@ -68,7 +68,6 @@ A lightweight Quran player built with Python that runs in the terminal and suppo
 - Windows
 - Linux
 - macOS
-- BSD (FreeBSD, OpenBSD, NetBSD)
 
 Tested on : Linux, Windows 
 
